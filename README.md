@@ -6,9 +6,9 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vgtom4&show_icons=true&theme=dark&custom_title=vgtom%27s%20GitHub%20Stats" alt="vgtom GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api?username=vgtom4&show_icons=true&theme=dark&custom_title=vgtom%27s%20GitHub%20Stats" alt="vgtom GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vgtom4&hide_progress=true&langs_count=6&layout=compact&theme=dark" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=vgtom4&hide_progress=true&langs_count=6&layout=compact&theme=dark" alt="Top Languages" />
 </p>
